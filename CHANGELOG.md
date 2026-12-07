@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.1](https://github.com/Miisterone/jbank-web/compare/v0.1.0...v0.1.1) (2026-12-07)
+
+
+### 🐛 Bug Fixes
+
+* use pnpm in dockerfile ([b45dc46](https://github.com/Miisterone/jbank-web/commit/b45dc46177139360d23c2b035465fb4b48f376c4))
+
+
+### 🔄 CI/CD
+
+* change release-type ([d630710](https://github.com/Miisterone/jbank-web/commit/d630710d22472b327fe542289a8d6ffd86bf1f33))
+
 ## [0.1.0](https://github.com/Miisterone/jbank-web/compare/v0.0.1...v0.1.0) (2026-12-07)
 
 
