@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.1](https://github.com/Miisterone/jbank-web/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+
+### 🐛 Bug Fixes
+
+* release please version ([a839d97](https://github.com/Miisterone/jbank-web/commit/a839d9782717bac052c8f78b41cfb8824b14b5ad))
+
+
+### 🧹 Chores & Maintenance
+
+* **pre-prod:** release 1.0.0 ([7c979fc](https://github.com/Miisterone/jbank-web/commit/7c979fcc9ad0397a46d1c0ed00d75c3ac79bcbd7))
+
 ## 1.0.0 (2026-12-07)
 
 
