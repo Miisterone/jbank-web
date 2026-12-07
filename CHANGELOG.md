@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.0](https://github.com/Miisterone/jbank-web/compare/v0.0.1...v0.1.0) (2026-12-07)
+
+
+### ✨ Features
+
+* init Vite + React Router ([1fabc63](https://github.com/Miisterone/jbank-web/commit/1fabc631805fdcc621e1483bc7c7d5aff43b9002))
+
+
+### 🔄 CI/CD
+
+* add docker file ([aeec55d](https://github.com/Miisterone/jbank-web/commit/aeec55d201c4d3047af8b2454eeba36bd80581fb))
+
 ## 1.0.0 (2026-12-07)
 
 
