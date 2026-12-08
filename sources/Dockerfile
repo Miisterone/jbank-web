@@ -6,6 +6,10 @@ FROM base AS development-dependencies-env
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --frozen-lockfile
 
+FROM development-dependencies-env AS dev
+COPY . .
+CMD ["pnpm", "run", "dev", "--host", "0.0.0.0", "--port", "8080"]
+
 FROM base AS production-dependencies-env
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --frozen-lockfile --prod
