@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.2](https://github.com/Miisterone/jbank-web/compare/v0.1.1...v0.1.2) (2026-12-08)
+
+
+### 🧪 Tests
+
+* add basic test ([aed5f23](https://github.com/Miisterone/jbank-web/commit/aed5f2303118c731fbc06c380cb56f938f79c23a))
+
+
+### 🔄 CI/CD
+
+* add jobs (test + lint) ([fd39862](https://github.com/Miisterone/jbank-web/commit/fd398628fcf266b30da059589e5d92b85ace40b6))
+* dev stage docker to have hot reload + eslint + prettier + husky ([341fc85](https://github.com/Miisterone/jbank-web/commit/341fc856198063814191096a8629b412c97af047))
+
 ## [0.1.1](https://github.com/Miisterone/jbank-web/compare/v0.1.0...v0.1.1) (2026-12-07)
 
 
